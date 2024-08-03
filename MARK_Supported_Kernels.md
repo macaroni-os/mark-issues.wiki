@@ -10,6 +10,10 @@ For amd64 and intel64, we have
 - `debian-sources-{testing/trixie}`
 - `vanilla-sources-{latest}`
 
+For arm64, we will have
+- `armbian-sources-{latest/edge}`
+for all boards that MARK/Macaroni users specifically request.
+
 We all speak `eix`, right?  (If not:  It's great!  `sudo emerge eix -v`, then `sudo eix-sync` and `eix -Iuc` to get started with it)
 
 ![image](https://github.com/user-attachments/assets/8db5ec83-c4eb-4dd2-bae9-2aaf8dac9f19)
