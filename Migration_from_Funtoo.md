@@ -1,0 +1,19 @@
+# Migrating from Funtoo to MARK
+
+It's quite easy, really.  There are three steps:
+. Edit `/etc/ego.conf` and change the sync_base_url:
+
+  ```
+  $ cat /etc/ego.conf
+  [global]
+  sync_base_url = https://github.com/macaroni-os/{repo}
+  ```
+. Delete the old Funtoo `meta-repo` dir:
+  ```
+  $ sudo rm -rf /var/git/meta-repo
+  ```
+. Re-sync your `meta-repo` to the new infrastructure for MARK:
+  ```
+  $ sudo ego sync
+  ```
+All done!
