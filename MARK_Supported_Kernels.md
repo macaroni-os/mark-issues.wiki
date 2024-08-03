@@ -5,10 +5,10 @@ In order to make kernel updates less painful, it helps to have the package manag
 
 ## Supported kernel versions
 For amd64 and intel64, we have 
-- debian-sources-6.5.10_p2
-- debian-sources-{latest-zfs}
-- debian-sources-{testing/trixie}
-- vanilla-sources-{latest}
+- `debian-sources-6.5.10_p2`
+- `debian-sources-{latest-zfs}`
+- `debian-sources-{testing/trixie}`
+- `vanilla-sources-{latest}`
 
 We all speak `eix`, right?  (If not:  It's great!  `sudo emerge eix -v`, then `sudo eix-sync` and `eix -Iuc` to get started with it)
 
