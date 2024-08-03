@@ -16,4 +16,11 @@ It's quite easy, really.  There are three steps:
   ```
   $ sudo ego sync
   ```
+
+## Switch upstream for your local `kit-fixups` clone
+
+```
+$ git remote set-url upstream https://github.com/macaroni-os/kit-fixups.git
+```
+
 All done!
