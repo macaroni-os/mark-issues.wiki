@@ -23,6 +23,8 @@ We all speak `eix`, right?  (If not:  It's great!  `sudo emerge eix -v`, then `s
 ## Unmaintained kernels
 Earlier versions are not supported.  Previous versions of a given slot will not be supported.
 
+There exist some old `debian-sources-lts` kernels in the `5.10` series from Funtoo that are unsupported.
+
 ## Features
 Our kernel ebuild currently supports a host of interesting and useful features:
 - binary kernel and modules installation, enabled by default; can be turned off by USE flag
