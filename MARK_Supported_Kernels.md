@@ -35,3 +35,5 @@ Our kernel ebuild currently supports a host of interesting and useful features:
 - encrypted-root (`ego profile mix-ins +encrypted-root`)
 - mdadm-root (`ego profile mix-ins mdadm-root`)
 - sshd in the initramfs (via USE flag)
+
+Whatever you could do in Funtoo, the goal is that you can still do it with MARK.
