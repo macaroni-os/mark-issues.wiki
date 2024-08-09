@@ -21,7 +21,7 @@ for all boards that MARK/Macaroni users specifically request.
 
 We all speak `eix`, right?  (If not:  It's great!  `sudo emerge eix -v`, then `sudo eix-sync` and `eix -Iuc` to get started with it)
 
-![image](https://github.com/user-attachments/assets/8db5ec83-c4eb-4dd2-bae9-2aaf8dac9f19)
+![image](https://github.com/user-attachments/assets/8b16651f-09e7-4f0e-9a9b-2854ff3099d2)
 ![image](https://github.com/user-attachments/assets/e2972a67-1a7d-4413-b9ef-b2d1e87e1f52)
 
 ## Unmaintained kernels
