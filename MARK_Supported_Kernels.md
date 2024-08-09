@@ -22,7 +22,6 @@ for all boards that MARK/Macaroni users specifically request.
 We all speak `eix`, right?  (If not:  It's great!  `sudo emerge eix -v`, then `sudo eix-sync` and `eix -Iuc` to get started with it)
 
 ![image](https://github.com/user-attachments/assets/a20af216-2137-4d65-89fd-4e1072c46314)
-![image](https://github.com/user-attachments/assets/e2972a67-1a7d-4413-b9ef-b2d1e87e1f52)
 
 ## Unmaintained kernels
 Earlier versions are not supported.  Previous versions of a given slot will not be supported.
