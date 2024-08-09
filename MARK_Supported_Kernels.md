@@ -4,11 +4,15 @@ An attempt will be made to update the kernel more regularly than happened in Fun
 In order to make kernel updates less painful, it helps to have the package manager handle building and installing the kernel and the initramfs, and then updating the boot loader.  Doing all of this manually by hand becomes a chore after a while, despite being Fun.  Automation scales better than any of us does individually.
 
 ## Supported kernel versions
-For amd64 and intel64, we have 
-- `debian-sources-6.5.10_p2`
-- `debian-sources-{latest-zfs}`
-- `debian-sources-{testing/trixie}`
+For amd64 and intel64, we have
+- `debian-sources-{trixie/6.9.ab}`
+- `debian-sources-{bookworm/6.1.xy}
+- `debian-sources-6.5.10_p2:funtoo/6.5.10_p2`
+
+We also have in our tree a sources-only autogen for
 - `vanilla-sources-{latest}`
+
+Some effort will be made to support the latest version that works with `openzfs`.
 
 For arm64, we will have
 - `armbian-sources-{latest/edge}`
