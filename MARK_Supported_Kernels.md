@@ -6,7 +6,7 @@ In order to make kernel updates less painful, it helps to have the package manag
 ## Supported kernel versions
 For amd64 and intel64, we have
 - `debian-sources-{trixie/6.9.ab}`
-- `debian-sources-{bookworm/6.1.xy}
+- `debian-sources-{bookworm/6.1.xy}`
 - `debian-sources-6.5.10_p2:funtoo/6.5.10_p2`
 
 We also have in our tree a sources-only autogen for
